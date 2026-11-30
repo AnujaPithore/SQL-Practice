@@ -13,10 +13,10 @@ I am learning SQL step-by-step at **ExcelR** and uploading my daily practice her
 | Topic | Status |
 | :--- | :--- |
 | SELECT, WHERE, ORDER BY | Done |
-| GROUP BY, HAVING | 
+| GROUP BY, HAVING | Done|
 | Aggregate Functions - SUM, COUNT, AVG | Done|
 | JOINS - INNER, LEFT, RIGHT, FULL | Done|
-| Subqueries | DONE|
+| Subqueries | Done||
 | DDL & DML - CREATE, INSERT, UPDATE, DELETE |Done|
 
 ## Tools Used
