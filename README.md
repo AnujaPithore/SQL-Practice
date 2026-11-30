@@ -12,12 +12,12 @@ I am learning SQL step-by-step at **ExcelR** and uploading my daily practice her
 
 | Topic | Status |
 | :--- | :--- |
-| SELECT, WHERE, ORDER BY | done |
+| SELECT, WHERE, ORDER BY | Done |
 | GROUP BY, HAVING | 
-| Aggregate Functions - SUM, COUNT, AVG | 
-| JOINS - INNER, LEFT, RIGHT, FULL | 
-| Subqueries | 
-| DDL & DML - CREATE, INSERT, UPDATE, DELETE |
+| Aggregate Functions - SUM, COUNT, AVG | Done|
+| JOINS - INNER, LEFT, RIGHT, FULL | Done|
+| Subqueries | DONE|
+| DDL & DML - CREATE, INSERT, UPDATE, DELETE |Done|
 
 ## Tools Used
 - MySQL Workbench
