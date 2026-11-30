@@ -23,7 +23,7 @@ I am learning SQL step-by-step at **ExcelR** and uploading my daily practice her
 - MySQL Workbench
 
 ## File Structure
-- `SQL Daily Code.sql` - Daily practice queries
+- `SQL Daily Code_10_10.sql` - Daily practice queries
 - `README.md` - About this project
 
 ## My Goal
