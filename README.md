@@ -12,7 +12,7 @@ I am learning SQL step-by-step at **ExcelR** and uploading my daily practice her
 
 | Topic | Status |
 | :--- | :--- |
-| SELECT, WHERE, ORDER BY | 
+| SELECT, WHERE, ORDER BY | done |
 | GROUP BY, HAVING | 
 | Aggregate Functions - SUM, COUNT, AVG | 
 | JOINS - INNER, LEFT, RIGHT, FULL | 
